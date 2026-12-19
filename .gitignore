@@ -1,0 +1,10 @@
+*.class
+*.jar
+*.iml
+.idea/
+.vscode/
+build/
+out/
+.DS_Store
+.env*
+*.log
